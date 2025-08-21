@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mantos Store</title>
+        <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div class="logo">Mantos Store</div>
+            <nav>
+                <ul>
+                    <li>Inicio</li>
+                    <li>Produtos</li>
+                    <li>Contato</li>
+                </ul>
+            </nav>
+        </header>
+        <main class="container">
+            <div class="tech-circle">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+            <div class="list">
+                <div class="item active">
+                    <div class="product-img">
+                        <img src="img/camisa flamengo.png" alt="Camisa do Flamengo">
+                    </div>
+                    <div class="content">
+                        <p class="product-tag">Novo lançamento!</p>
+                        <p class="product-name">Camisa Flamengo 2025/26</p>
+                        <p class="description">
+                            O Flamengo apresentou sua nova camisa para a temporada 2025/26, unindo tradição e modernidade. O manto traz design inovador, mantendo as clássicas cores rubro-negras. Uma peça que simboliza a paixão da Nação em mais um capítulo de glórias.
+                        </p>
+                        <button class="btn">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="product-img">
+                        <img src="img/camisa palmeiras.png" alt="Camisa do Palmeiras">
+                    </div>
+                    <div class="content">
+                        <p class="product-tag">Novo lançamento!</p>
+                        <p class="product-name">Camisa Palmeiras 2025/26</p>
+                        <p class="description">
+                            O Palmeiras lançou sua nova camisa para a temporada 2025/26, destacando a força do verde tradicional com detalhes modernos. O manto reforça a identidade alviverde e a garra da torcida em busca de novas conquistas.
+                        </p>
+                        <button class="btn">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="product-img">
+                        <img src="img/camisa corinthians.png" alt="Camisa do Corinthians">
+                    </div>
+                    <div class="content">
+                        <p class="product-tag">Novo lançamento!</p>
+                        <p class="product-name">Camisa Corinthians 2025/26</p>
+                        <p class="description">
+                            O Corinthians apresentou sua camisa 2025/26, unindo o preto e branco em um design marcante. O uniforme celebra a tradição corinthiana e a fiel torcida, simbolizando raça e paixão em cada jogo.
+                        </p>
+                        <button class="btn">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+            <div class="arrows">
+                <button class="arrow-btn" id="prev">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="16"
+                        fill="#fff"
+                        class="bi bi-arrow-left-square"
+                        viewBox="0 0 16 16"
+                    >
+                        <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm11.5 5.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"/>
+                    </svg>
+                </button>
+                <button class="arrow-btn" id="next">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="16"
+                        height="16"
+                        fill="#fff"
+                        class="bi bi-arrow-right-square"
+                        viewBox="0 0 16 16"
+                    >
+                        <path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm4.5 5.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="indicators">
+                <div class="numbers">01</div>
+                <div class="dots">
+                    <div class="dot active"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+            <div class="footer_copyright">
+                &#169
+             2025 Criado por
+                <a class="github" href="https://github.com/joaolopes45" target="_blank">João Victor</a>
+            </div>
+        </main>
+    </body>
+    <script src="js/script.js"></script>
+</html>
